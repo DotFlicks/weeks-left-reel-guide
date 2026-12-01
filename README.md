@@ -214,18 +214,16 @@ You're my animation studio. I'm uploading:
 - transcript.txt with the correct words
 - a reference image: the visual style AND the storyboard (panels in reading order)
 - a music track
-
 Make one fully animated vertical video:
 1. Format: 1080x1920, 30 fps, MP4 (H.264 + AAC), fully animated in the exact style of the reference image. Study the characters closely (proportions, line weight, faces) and build the look, characters and props from scratch to match.
 2. Words: transcribe the voice-over for timing, but take every on-screen word from my transcript (speech-to-text mishears words).
-3. Editing: hard cuts only, no fades. In the hook, a new shot every 1-2.5 s. After that, one shot per sentence or clause (1.5-4 s). Land key visuals on their spoken words, follow the storyboard panels in order, and end on a callback to the opening image, held to the end.
+3. Editing: hard cuts only, no fades.
 4. Characters: the same proportions in every shot and natural poses (elbows and knees bend the right way, feet on the ground, hands really holding props), with subtle life when idle (breathing, blinking). Show me a character sheet first.
 5. Safe zones: keep faces, text and key objects centred, away from the top bar, the right-side buttons and the bottom caption area.
 6. Subtitles: burnt in, word-by-word highlight, boxed style, sitting just above the caption area. First show me a sheet of 8 subtitle styles and let me pick, then the colour.
 7. Music: background track at 17% volume, no fade-in, cut to end with the video, fading out over the last 2 seconds.
 8. Before the final render, show me stills of every shot.
 9. Deliver the MP4, 4 thumbnails (1080x1920) in the same style with 3-4 words of big bold text, and a one-sentence description in the video's vibe, plus which thumbnail to lead with.
-
 Check your own work (safe zones, poses, subtitle timing, audio sync) before sending, and tell me any assumptions you made.
 ```
 
@@ -238,7 +236,7 @@ Check your own work (safe zones, poses, subtitle timing, audio sync) before send
 Upload all 3 voice-overs and paste this **under** Prompt 2:
 
 ```text
-Change of plan: I'm uploading 3 voice-over files instead of one. Each starts with a different hook (Hook 1, 2, 3 in my transcript), then the exact same body recording. Make one video per voice-over. Check that the body is the same take in every file, render it ONCE and reuse it frame for frame, so the versions are identical after the hook; only the hook shots differ. On the subtitle sheet, show one row per version with its own hook, and let me pick a style per version. Work in parallel where you can.
+Change of plan: I'm uploading 3 voice-over files instead of one. Each starts with a different hook (Hook 1, 2, 3 in my transcript), then the exact same body recording. Make one video per voice-over. Check that the body is the same take in every file, render it ONCE and reuse it frame for frame, so the versions are identical after the hook; only the hook shots differ. Make each hook very different from each other or else Instagram will think it's a dupe.  On the subtitle sheet, show one row per version with its own hook, and let me pick a style per version. Work in parallel where you can.
 ```
 
 ---
